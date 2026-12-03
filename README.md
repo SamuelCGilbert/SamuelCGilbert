@@ -19,6 +19,9 @@ I like building small apps, automations and fixes for the things I use every day
 - **[MouseProbe](https://github.com/SamuelCGilbert/mouseprobe)**: finds what
   makes your mouse stutter on Windows: slow mouse hooks in other programs, or
   wireless/USB dropouts. [Download](https://github.com/SamuelCGilbert/mouseprobe/releases/latest)
+- **[subguard](https://github.com/SamuelCGilbert/bazarr-subguard)**: checks every
+  subtitle Bazarr downloads against the speech in the video, re-times the ones
+  that are off, and has Bazarr replace the ones it can't fix.
 
 ## Linux apps on Wayland
 
