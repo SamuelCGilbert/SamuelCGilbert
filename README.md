@@ -22,6 +22,9 @@ I like building small apps, automations and fixes for the things I use every day
 - **[subguard](https://github.com/SamuelCGilbert/bazarr-subguard)**: checks every
   subtitle Bazarr downloads against the speech in the video, re-times the ones
   that are off, and has Bazarr replace the ones it can't fix.
+- **[plex-jellyfin-sync](https://github.com/SamuelCGilbert/plex-jellyfin-sync)**: keeps
+  Plex and Jellyfin in step both ways: what you've watched, where you stopped,
+  ratings, the watchlist and playlists. For a home that uses both.
 
 ## Linux apps on Wayland
 
