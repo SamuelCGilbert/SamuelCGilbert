@@ -25,6 +25,9 @@ I like building small apps, automations and fixes for the things I use every day
 - **[plex-jellyfin-sync](https://github.com/SamuelCGilbert/plex-jellyfin-sync)**: keeps
   Plex and Jellyfin in step both ways: what you've watched, where you stopped,
   ratings, the watchlist and playlists. For a home that uses both.
+- **[Defaulter](https://github.com/SamuelCGilbert/defaulter)**: right-click any
+  file in Dolphin, Files or Nemo and choose which app opens that type from now on.
+  It also sets your default browser and mail client. For Linux desktops.
 
 ## Linux apps on Wayland
 
